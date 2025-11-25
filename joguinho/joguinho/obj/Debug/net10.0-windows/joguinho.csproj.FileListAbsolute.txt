@@ -1,0 +1,16 @@
+C:\Users\Administrador\source\repos\joguinho\joguinho\bin\Debug\net10.0-windows\joguinho.exe
+C:\Users\Administrador\source\repos\joguinho\joguinho\bin\Debug\net10.0-windows\joguinho.deps.json
+C:\Users\Administrador\source\repos\joguinho\joguinho\bin\Debug\net10.0-windows\joguinho.runtimeconfig.json
+C:\Users\Administrador\source\repos\joguinho\joguinho\bin\Debug\net10.0-windows\joguinho.dll
+C:\Users\Administrador\source\repos\joguinho\joguinho\bin\Debug\net10.0-windows\joguinho.pdb
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.Form1.resources
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.csproj.GenerateResource.cache
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.AssemblyInfoInputs.cache
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.AssemblyInfo.cs
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.dll
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\refint\joguinho.dll
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.pdb
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\joguinho.genruntimeconfig.cache
+C:\Users\Administrador\source\repos\joguinho\joguinho\obj\Debug\net10.0-windows\ref\joguinho.dll

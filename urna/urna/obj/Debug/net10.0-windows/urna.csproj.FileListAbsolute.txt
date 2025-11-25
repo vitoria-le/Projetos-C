@@ -1,0 +1,16 @@
+C:\Users\Administrador\source\repos\urna\urna\bin\Debug\net10.0-windows\urna.exe
+C:\Users\Administrador\source\repos\urna\urna\bin\Debug\net10.0-windows\urna.deps.json
+C:\Users\Administrador\source\repos\urna\urna\bin\Debug\net10.0-windows\urna.runtimeconfig.json
+C:\Users\Administrador\source\repos\urna\urna\bin\Debug\net10.0-windows\urna.dll
+C:\Users\Administrador\source\repos\urna\urna\bin\Debug\net10.0-windows\urna.pdb
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.Form1.resources
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.csproj.GenerateResource.cache
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.AssemblyInfoInputs.cache
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.AssemblyInfo.cs
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.csproj.CoreCompileInputs.cache
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.dll
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\refint\urna.dll
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.pdb
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\urna.genruntimeconfig.cache
+C:\Users\Administrador\source\repos\urna\urna\obj\Debug\net10.0-windows\ref\urna.dll
